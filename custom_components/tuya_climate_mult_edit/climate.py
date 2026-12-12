@@ -277,6 +277,10 @@ CLIMATE_DESCRIPTIONS: dict[DeviceCategory, TuyaClimateEntityDescription] = {
         key="kt",
         switch_only_hvac_mode=HVACMode.COOL,
     ),
+    DeviceCategory.KTKZQ: TuyaClimateEntityDescription(
+        key="ktkzq",
+        switch_only_hvac_mode=HVACMode.COOL,
+    ),
     DeviceCategory.QN: TuyaClimateEntityDescription(
         key="qn",
         switch_only_hvac_mode=HVACMode.HEAT,
